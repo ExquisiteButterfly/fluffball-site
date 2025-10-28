@@ -1,0 +1,60 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2022.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px 'Apple Color Emoji'}
+    span.s2 {font: 12.0px 'Lucida Grande'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Fluff-Ball says hi!&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{margin:0;background:#fff9e6;font-family:sans-serif;color:#111;text-align:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chick{width:160px;height:160px;margin:30px auto;border-radius:50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:radial-gradient(circle at 40% 35%,#ffe99c 0 40%,#ffd166 41% 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:relative;animation:bob 2s ease-in-out infinite}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eye{position:absolute;width:14px;height:14px;background:#111;border-radius:50%}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eye.left{top:56px;left:56px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eye.right{top:56px;right:56px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.beak{position:absolute;left:50%;transform:translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top:82px;width:0;height:0;border-left:14px solid transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right:14px solid transparent;border-top:18px solid #f59e0b}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes bob{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button{font-size:16px;background:#ffedd5;border:2px solid #f59e0b;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:10px;padding:10px 16px;color:#7c2d12;cursor:pointer}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;<span class="s1">🐥</span> Fluff-Ball says hi!&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Click the button to hear me chirp!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="chick"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="eye left"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="eye right"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="beak"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button onclick="speak()"&gt;<span class="s2">▶︎</span> Play greeting&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function speak(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const line="Cheep-cheep! It’s Fluff-Ball. I’m so happy you wrote to my family!";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const u=new SpeechSynthesisUtterance(line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>u.pitch=1.2;u.rate=1.0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>speechSynthesis.speak(u);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
